@@ -140,6 +140,9 @@ SPECIFIC STYLES
 .hero {
     background-color: var(--maroon-dark);
     color: var(--light);
+    background-image: url(/images/bannerimg.jpg);
+    background-color: var(--maroon);
+    background-blend-mode: multiply;
 }
 .hero a {
     text-decoration: none;
