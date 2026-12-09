@@ -1,0 +1,308 @@
+:root {
+    /* colors */
+    --black: #020101;
+    --crimson-dark: #200707;
+    --crimson: #2F0000;
+    --maroon-dark: #490000;
+    --maroon: #650000;
+    --red: #f80d0d;
+    --light: #f3efed;
+    --grey: #d1cbcb;
+    --charcoal: #575656;
+    /* transluscent colors */
+    --black-transluscent: rgba(8, 0, 0, 0.75);
+    --crimson-transluscent: rgba(47, 0, 0, 0.75);
+    /* fonts */
+    --heading: "UnifrakturCook";
+    --body: "Gentium Book Plus";
+}
+/* ==================== 
+BASE STYLES 
+==================== */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--body);
+}
+footer {
+    background-color: var(--maroon-dark);
+    position: relative;
+}
+h1,
+h2,
+h3 {
+font-family: "UnifrakturCook", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+/* ==================== 
+DIV CLASS & ID
+SPECIFIC STYLES 
+==================== */
+.container {
+    margin: 0 auto;
+    padding: 10px;
+}
+.hero {
+    background-color: var(--maroon-dark);
+    color: var(--light);
+}
+.hero a {
+    text-decoration: none;
+    color: var(--light);
+    font-weight: bold;
+}
+.hero-section {
+    background-color: var(--maroon-dark);
+}
+.hero-box {
+    background-color: var(--crimson-dark);
+    padding: 10px;
+    color: var(--light);
+}
+.feature-cards {
+    background-color: var(--maroon-dark);
+    text-align: center;
+    color: var(--light);
+}
+.card p {
+    color: var(--grey);
+}
+.map {
+    height: 200px;
+    background-image: url(/images/map.svg);
+}
+.contact-form {
+    background-color: var(--crimson);
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-top: -80px;
+}
+.contact-form h3 {
+    margin: 0 0 10px;
+}
+.contact-form p {
+    margin: 0 0 10px;
+}
+.contact-form input,
+.contact-form textarea {
+    display: block; /* full width all the time */
+    background-color: var(--light);
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin-bottom: 6px;
+    resize: none;
+}
+.contact-form button {
+    background-color: var(--black);
+    background-color: var(--light);
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact-info,
+.contact-info a {
+    color: var(--light);
+}
+.marker {
+    background-color: rgba(243, 239, 237, 0.5);
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 10%;
+    transform: translate(-50%, -50%);
+}
+.marker-inner {
+    background-color: var(--light);
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+}
+ /* ~ navbar styling ~ :3 */
+
+.sticky {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--black);
+    color: var(--light);
+}
+.brand-title {
+    font-size: 1.5rem;
+    margin: .5rem;
+    text-decoration: none;
+    color: var(--light);
+}
+.navbar-links ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.link {
+    text-decoration: none;
+    color: var(--light);
+    margin: 1rem 0;
+    padding: .7rem 1rem;
+}
+.link:hover {
+    background-color: var(--maroon-dark);
+    text-decoration: underline;
+    width: 8rem;
+    border-radius: 15px;
+}
+.navbar-links li {
+    list-style: none;
+}
+.navbar-links li a {
+    text-decoration: none;
+    color: var(--light);
+    padding: 1rem;
+    display: block;
+}
+.navbar-links li:hover {
+    background-color: var(--maroon-dark);
+}
+.toggle-button {
+    position: absolute;
+    top: .75rem;
+    right: 1rem;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 31px;
+    height: 21px;
+}
+.toggle-button .bar {
+    height: 3px;
+    width: 100%;
+    background-color: var(--light);
+    border-radius: 10px;
+}
+/* OLD STINKY CSS
+#wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 3px solid var(--crimson-dark);
+}
+.container,
+.dark-container {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+.container {
+    background-color: var(--maroon);
+}
+.dark-container {
+    background-color: var(--crimson-dark);
+}
+.hero-container {
+    background-image: url("images/bannerimg.jpg");
+    background-color: var(--crimson-dark);
+    background-blend-mode: darken;
+    background-size: cover;
+    padding: 1.5rem;
+    color: var(--light);
+}
+.hero-section {
+    background-color: var(--black-transluscent);
+    color: var(--light);
+    border: 2px solid var(--maroon);
+    border-radius: 10px;
+    margin: 0 1rem;
+    padding: 1rem;
+}
+.feature {
+    background-color: var(--maroon-dark);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.feature-card {
+    max-width: 350px;
+    text-align: center;
+}
+.eyebrow {
+    font-size: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.row-layout {
+    display: flex;
+    padding: 1rem;
+    flex-direction: column;
+}
+.template {
+    align-items: center;
+}
+#tooltip {
+    display: block;
+    cursor: pointer;
+}
+#tooltip .tooltiptext {
+    visibility: hidden;
+    position: fixed;
+    font-family: var(--heading);
+    font-size: 32px;
+}
+#tooltip:hover .tooltiptext {
+    visibility: hidden;
+    transform: translateX(-25px);
+} */
+
+/* =====================
+    MEDIA QUERIES
+===================== */
+
+/* ~ mobile responsive navbar ~ <3 */
+
+@media (max-width: 400px) {
+    .toggle-button {
+        display: flex;
+    }
+    .navbar-links {
+        display: none;
+        width: 100%;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .navbar-links ul {
+        width: 100%;
+        flex-direction: column;
+    }
+    .navbar-links li {
+        text-align: center;
+    }
+    .navbar-links li a {
+        padding: .5rem 1rem;
+    }
+    .navbar-links.active {
+        display: flex;
+    }
+}
+
+/* ~ desktop styling ~ <3 */
