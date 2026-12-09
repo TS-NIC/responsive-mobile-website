@@ -38,6 +38,15 @@ font-family: "UnifrakturCook", cursive;
   font-weight: 700;
   font-style: normal;
 }
+h1 {
+    font-size: 48px;
+}
+h2 {
+    font-size: 36px;
+}
+p {
+    font-size: 16px;
+}
 
 
 /* ==================== 
@@ -48,92 +57,20 @@ SPECIFIC STYLES
     margin: 0 auto;
     padding: 10px;
 }
-.hero {
-    background-color: var(--maroon-dark);
-    color: var(--light);
+.eyebrow {
+    font-family: var(--body);
+    font-size: 16px;
+    font-weight: normal;
 }
-.hero a {
-    text-decoration: none;
-    color: var(--light);
-    font-weight: bold;
-}
-.hero-section {
-    background-color: var(--maroon-dark);
-}
-.hero-box {
-    background-color: var(--crimson-dark);
-    padding: 10px;
-    color: var(--light);
-}
-.feature-cards {
-    background-color: var(--maroon-dark);
-    text-align: center;
-    color: var(--light);
-}
-.card p {
-    color: var(--grey);
-}
-.map {
-    height: 200px;
-    background-image: url(/images/map.svg);
-}
-.contact-form {
-    background-color: var(--crimson);
-    padding: 20px;
-    color: white;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    margin-top: -80px;
-}
-.contact-form h3 {
-    margin: 0 0 10px;
-}
-.contact-form p {
-    margin: 0 0 10px;
-}
-.contact-form input,
-.contact-form textarea {
-    display: block; /* full width all the time */
+.button {
     background-color: var(--light);
     border: none;
     border-radius: 5px;
-    padding: 6px 12px;
-    margin-bottom: 6px;
-    resize: none;
-}
-.contact-form button {
-    background-color: var(--black);
-    background-color: var(--light);
-    border: none;
-    border-radius: 5px;
-    padding: 6px 12px;
-    margin-bottom: 6px;
+    padding: 10px 20px;
+    margin: 5px 0 20px;
+    width: 120px;
     font-weight: bold;
     cursor: pointer;
-}
-.contact-info,
-.contact-info a {
-    color: var(--light);
-}
-.marker {
-    background-color: rgba(243, 239, 237, 0.5);
-    width: 60px;
-    height: 60px;
-    border-radius: 60px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: absolute;
-    left: 50%;
-    top: 10%;
-    transform: translate(-50%, -50%);
-}
-.marker-inner {
-    background-color: var(--light);
-    width: 20px;
-    height: 20px;
-    border-radius: 20px;
 }
  /* ~ navbar styling ~ :3 */
 
@@ -199,6 +136,189 @@ SPECIFIC STYLES
     width: 100%;
     background-color: var(--light);
     border-radius: 10px;
+}
+.hero {
+    background-color: var(--maroon-dark);
+    color: var(--light);
+}
+.hero a {
+    text-decoration: none;
+    color: var(--light);
+    font-weight: bold;
+}
+.hero-section {
+    background-color: var(--maroon-dark);
+}
+.hero-box {
+    background-color: var(--crimson-dark);
+    padding: 30px 15px;
+    color: var(--light);
+}
+.feature-cards {
+    background-color: var(--maroon-dark);
+    text-align: center;
+    color: var(--light);
+}
+.card p {
+    color: var(--grey);
+}
+.image-section {
+    background-color: var(--crimson);
+    color: var(--light);
+}
+.image-section h2 {
+    font-size: 16px;
+    font-family: var(--body);
+    margin: 0 0 10px;
+}
+.image-section h3 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+.image {
+    height: 200px;
+    background-image: url(images/bannerimg.jpg);
+}
+.template {
+    background-color: var(--maroon-dark);
+    color: var(--light);
+}
+.video-section {
+    background-color: var(--crimson-dark);
+    color: var(--light);
+    display: flex;
+    flex-direction: column;
+}
+.video-section h2 {
+    font-size: 16px;
+    font-family: var(--body);
+    margin: 30px 0 0;
+}
+.video-section h3{
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+.video-section p {
+    margin: 0 0 20px;
+}
+.video-box {
+    background-color: var(--crimson);
+    width: auto;
+    height: 350px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.headline {
+    background-color: var(--maroon);
+    color: var(--light);
+}
+.box-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 20px 0;
+}
+.box {
+    background-color: var(--maroon-dark);
+    padding: 20px;
+    text-align: center;
+}
+.box a {
+    text-decoration: none;
+    color: var(--light);
+}
+.call-to-action {
+    background-color: var(--maroon-dark);
+    color: var(--light);
+}
+.call-to-action h2 {
+    margin: 20px 0;
+}
+.call-to-action button {
+    margin-top: 20px;
+}
+.call-to-action .image {
+    background-image: url(/images/map.svg);
+    position: relative;
+    top: 20px;
+}
+.gallery {
+    background-color: var(--crimson-dark);
+    color: var(--light);
+    display: flex;
+    flex-direction: column;
+}
+.gallery-box {
+    background-color: var(--maroon-dark);
+    align-self: center;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+}
+.map {
+    height: 200px;
+    background-image: url(/images/map.svg);
+}
+.contact-form {
+    background-color: var(--crimson);
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-top: -80px;
+}
+.contact-form h3 {
+    margin: 0 0 10px;
+}
+.contact-form p {
+    margin: 0 0 10px;
+}
+.contact-form input,
+.contact-form textarea {
+    display: block; /* full width all the time */
+    background-color: var(--light);
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin-bottom: 6px;
+    resize: none;
+}
+.contact-form button {
+    background-color: var(--light);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact-info,
+.contact-info a {
+    color: var(--light);
+}
+.marker {
+    background-color: rgba(243, 239, 237, 0.5);
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 10%;
+    transform: translate(-50%, -50%);
+}
+.marker-inner {
+    background-color: var(--light);
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
 }
 /* OLD STINKY CSS
 #wrapper {
