@@ -89,7 +89,6 @@ SPECIFIC STYLES
     z-index: 100;
 }
 .navbar {
-    padding: 0 10px;
     display: flex;
     justify-content: space-between;
     align-items: center;
