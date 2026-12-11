@@ -1,5 +1,6 @@
 :root {
-    /* colors */
+    /* ~ colors ^u^ ~ */
+    
     --black: #020101;
     --crimson-dark: #200707;
     --crimson: #2F0000;
@@ -9,10 +10,14 @@
     --light: #f3efed;
     --grey: #d1cbcb;
     --charcoal: #575656;
-    /* transluscent colors */
+    
+    /* transluscent colors o_0 */
+
     --black-transluscent: rgba(8, 0, 0, 0.75);
     --crimson-transluscent: rgba(47, 0, 0, 0.75);
-    /* fonts */
+    
+    /* ~ fonts ~ :3 */
+    
     --heading: "UnifrakturCook";
     --body: "Gentium Book Plus";
 }
@@ -58,13 +63,14 @@ p {
 DIV CLASS & ID
 SPECIFIC STYLES 
 ==================== */
+
 .container {
     margin: 0 auto;
     max-width: 900px;
     position: relative;
 }
 .wrapper {
-    padding: 10px;
+    padding: 20px;
 }
 .eyebrow {
     font-family: var(--body);
@@ -88,6 +94,9 @@ SPECIFIC STYLES
     top: 0;
     z-index: 100;
 }
+.sticky .container {
+    padding: 0 10px;
+}
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -109,12 +118,6 @@ SPECIFIC STYLES
     color: var(--light);
     margin: 1rem 0;
     padding: .7rem 1rem;
-}
-.link:hover {
-    background-color: var(--maroon-dark);
-    text-decoration: underline;
-    width: 8rem;
-    border-radius: 15px;
 }
 .navbar-links li {
     list-style: none;
@@ -144,6 +147,9 @@ SPECIFIC STYLES
     background-color: var(--light);
     border-radius: 10px;
 }
+
+/* hero section (row 1) */
+
 .hero {
     background-color: var(--crimson);
     color: var(--light);
@@ -164,16 +170,39 @@ SPECIFIC STYLES
     padding: 30px 15px;
     color: var(--light);
     max-width: 900px;
-    margin: 0 auto;
 }
-.feature-cards {
+
+/* feature section (row 2) */
+
+.feature {
     background-color: var(--maroon-dark);
     text-align: center;
     color: var(--light);
 }
+.feature h2 {
+    margin-bottom: 20px;
+}
+.feature-marker {
+    background-color: var(--charcoal);
+    width: 40px;
+    height: 40px;
+    border-radius: 40px;
+    margin: 0 auto 10px;
+}
+.card {
+    max-width: 400px;
+    margin: 0 auto;
+}
+.card h3 {
+    margin: 0 0 10px;
+}
 .card p {
     color: var(--grey);
+    padding: 10px;
 }
+
+/* image section (row 3) */
+
 .image-section {
     background-color: var(--crimson);
     color: var(--light);
@@ -187,14 +216,32 @@ SPECIFIC STYLES
     font-size: 36px;
     margin: 0 0 10px;
 }
+.image-layout button {
+    margin: 20px 0 0;
+}
 .image {
     height: 200px;
     background-image: url(images/bannerimg.jpg);
 }
+
+/* template section (row 4) */
+
 .template {
     background-color: var(--maroon-dark);
     color: var(--light);
 }
+.template .container {
+    max-width: 600px;
+}
+.template h2 {
+    margin: 0 0 20px;
+}
+.template p {
+    max-width: 350px;
+    margin: 1rem 0 0;
+}
+/* video section (row 5) */
+
 .video-section {
     background-color: var(--crimson-dark);
     color: var(--light);
@@ -215,13 +262,16 @@ SPECIFIC STYLES
 }
 .video-box {
     background-color: var(--crimson);
-    width: auto;
+    max-width: auto;
     height: 350px;
     padding: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
+
+/* headline section (row 6) */
+
 .headline {
     background-color: var(--maroon);
     color: var(--light);
@@ -241,6 +291,9 @@ SPECIFIC STYLES
     text-decoration: none;
     color: var(--light);
 }
+
+/* call to action section (row 7) */
+
 .call-to-action {
     background-color: var(--maroon-dark);
     color: var(--light);
@@ -256,6 +309,9 @@ SPECIFIC STYLES
     position: relative;
     top: 20px;
 }
+
+/* gallery (row 8) */
+
 .gallery {
     background-color: var(--crimson-dark);
     color: var(--light);
@@ -274,6 +330,9 @@ SPECIFIC STYLES
     align-items: center;
     padding: 30px;
 }
+
+/* footer */
+
 .map {
     height: 200px;
     background-image: url(/images/map.svg);
@@ -450,7 +509,52 @@ SPECIFIC STYLES
 /* ~ desktop styling ~ <3 */
 
 @media (min-width: 900px) {
+    
+    /* hero */
+
+    .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    }
+    .title h1 {
+        max-width: 250px;
+    }
+    .title p {
+        max-width: 400px;
+    }
+
+    /* feature cards (row 2) */
+    
+    .feature-cards {
+    display: flex;
+    gap: 4rem;
+    }
+
+    .feature .container {
+        width: 600px;
+    }
+
+    /* image (row 3) */
+
+    .image-layout {
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        gap: 20px;
+        align-items: center;
+    }
+    .caption {
+        max-width: 400px;
+    }
+    .image {
+        width: 400px;
+        height: 500px;
+    }
+    /* footer */
     .map {
+
         height: 350px;
     }
     .contact-form {
@@ -459,4 +563,18 @@ SPECIFIC STYLES
         bottom: 20px;
         margin: 0;
     }
+
+    /* template (row 4) */
+
+    .template .container div {
+        display: flex;
+        gap: 20px;
+    }
+    .template .container {
+        padding: 20px 0;
+    }
+    .template p {
+    max-width: 350px;
+    margin: 0;
+}
 }
