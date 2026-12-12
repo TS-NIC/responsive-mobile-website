@@ -18,8 +18,8 @@
     
     /* ~ fonts ~ :3 */
     
-    --heading: "UnifrakturCook";
-    --body: "Gentium Book Plus";
+    --heading: "Pirata One";
+    --body: "Goudy Bookletter 1911;";
 }
 /* ==================== 
 BASE STYLES 
@@ -41,11 +41,12 @@ footer {
 }
 h1,
 h2,
-h3 {
-font-family: "UnifrakturCook", cursive;
-  font-weight: 700;
-  font-style: normal;
-  margin: 0;
+h3,
+h4 {
+    font-family: "Pirata One", system-ui;
+    font-weight: 500;
+    font-style: normal;
+    margin: 0;
 }
 h1 {
     font-size: 48px;
@@ -56,6 +57,11 @@ h2 {
 p {
     font-size: 16px;
     margin: 0;
+    line-height: 25px;
+}
+sup {
+    font-size: 16px;
+    font-weight: 200;
 }
 
 
@@ -147,6 +153,32 @@ SPECIFIC STYLES
     background-color: var(--light);
     border-radius: 10px;
 }
+#tooltip {
+        display: block;
+        cursor: pointer;
+        }
+#tooltip .tooltiptext {
+    visibility: hidden;
+    position: fixed;
+    font-size: 32px;
+}
+#tooltip .tooltiptext h2 {
+    font-family: var(--heading);
+}
+#tooltip .tooltiptext p {
+    font-family: var(--body);
+}
+#tooltip:hover .tooltiptext {
+    visibility: hidden;
+    background-color: var(--black-transluscent);
+    color: var(--maroon);
+    text-shadow: 0 0 3px var(--maroon-dark);
+    margin: 10px;
+    padding: 30px;
+    width: 200px;
+    transform: translateX(-25px);
+}
+
 
 /* hero section (row 1) */
 
@@ -157,16 +189,22 @@ SPECIFIC STYLES
     background-color: var(--maroon);
     background-blend-mode: multiply;
 }
+.title p {
+    margin: 20px 0;
+}
 .hero a {
     text-decoration: none;
     color: var(--light);
     font-weight: bold;
 }
 .hero-section {
-    background-color: var(--crimson);
+    background-color: var(--maroon-dark);
+
 }
 .hero-box {
     background-color: var(--black);
+    border-radius: 0 0 20px 20px;
+    margin: 0 20px;
     padding: 30px 15px;
     color: var(--light);
     max-width: 900px;
@@ -187,7 +225,7 @@ SPECIFIC STYLES
     width: 40px;
     height: 40px;
     border-radius: 40px;
-    margin: 0 auto 10px;
+    margin: 0 auto 20px;
 }
 .card {
     max-width: 400px;
@@ -257,8 +295,8 @@ SPECIFIC STYLES
     font-size: 36px;
     margin: 0 0 10px;
 }
-.video-section p {
-    margin: 0 0 20px;
+.video-section div p {
+    margin: 20px 0;
 }
 .video-box {
     background-color: var(--crimson);
@@ -268,6 +306,10 @@ SPECIFIC STYLES
     display: flex;
     align-items: center;
     justify-content: center;
+    background-image: url(images/play\ video\ icon.svg);
+    background-repeat: no-repeat;
+    background-size: 80px;
+    background-position: center;
 }
 
 /* headline section (row 6) */
@@ -275,16 +317,26 @@ SPECIFIC STYLES
 .headline {
     background-color: var(--maroon);
     color: var(--light);
+    text-align: center;
+}
+.headline .eyebrow {
+    color: var(--grey);
+}
+.headline h3 {
+    font-size: 36px;
+}
+.headline h4 {
+    font-size: 28px;
 }
 .box-container {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    padding: 20px;
+    padding: 20px 0;
 }
 .box {
     background-color: var(--maroon-dark);
-    padding: 20px;
+    padding: 50px;
     text-align: center;
 }
 .box a {
@@ -306,6 +358,7 @@ SPECIFIC STYLES
 }
 .call-to-action .image {
     background-image: url(/images/map.svg);
+    height: 300px;
     position: relative;
     top: 20px;
 }
@@ -510,13 +563,42 @@ SPECIFIC STYLES
 
 @media (min-width: 900px) {
     
+    /* header */
+    #tooltip {
+        display: block;
+        cursor: pointer;
+        }
+    #tooltip .tooltiptext {
+        visibility: hidden;
+        position: fixed;
+        font-size: 32px;
+    }
+    #tooltip .tooltiptext h2 {
+        font-family: var(--heading);
+    }
+    #tooltip .tooltiptext p {
+        font-family: var(--body);
+    }
+    
+
+    #tooltip:hover .tooltiptext {
+        visibility: visible;
+        background-color: var(--black-transluscent);
+        color: var(--maroon);
+        text-shadow: 0 0 3px var(--maroon-dark);
+        margin: 10px;
+        padding: 30px;
+        width: 200px;
+        transform: translateX(-25px);
+    }
+
     /* hero */
 
     .title {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
     }
     .title h1 {
         max-width: 250px;
@@ -528,8 +610,8 @@ SPECIFIC STYLES
     /* feature cards (row 2) */
     
     .feature-cards {
-    display: flex;
-    gap: 4rem;
+        display: flex;
+        gap: 20px;
     }
 
     .feature .container {
@@ -552,9 +634,10 @@ SPECIFIC STYLES
         width: 400px;
         height: 500px;
     }
-    /* footer */
-    .map {
 
+    /* footer */
+
+    .map {
         height: 350px;
     }
     .contact-form {
@@ -574,7 +657,46 @@ SPECIFIC STYLES
         padding: 20px 0;
     }
     .template p {
-    max-width: 350px;
+    width: 400px;
     margin: 0;
-}
+    }
+
+    /* video (row 5) */
+    .video-layout {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 100px;
+    }
+    .video-layout div {
+        width: 400px;
+    }
+
+    /* headling (row 6) */
+    .headline {
+        text-align: center;
+    }
+    .box-container {
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+    }
+    .box {
+        padding: 50px;
+    }
+
+    /* call to action */
+
+    .call-to-action .layout {
+        display: flex;
+        align-items: center;
+        gap: 100px;
+    }
+    .call-to-action .image {
+        position: static;
+        width: 700px;
+        height: 350px;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
 }
