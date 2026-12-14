@@ -72,7 +72,7 @@ SPECIFIC STYLES
 
 .container {
     margin: 0 auto;
-    max-width: 900px;
+    max-width: 100%;
     position: relative;
 }
 .wrapper {
@@ -108,6 +108,7 @@ SPECIFIC STYLES
     justify-content: space-between;
     align-items: center;
     color: var(--light);
+    padding: 6px;
 }
 .brand-title {
     font-size: 1.5rem;
@@ -374,16 +375,21 @@ SPECIFIC STYLES
 .gallery h3 {
     padding: 0 0 10px;
 }
+.gallery-layout {
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+    max-width: 100%;
+}
 .gallery-box {
     background-color: var(--maroon-dark);
     align-self: center;
-    width: 200px;
+    min-width: 200px;
     height: 200px;
     display: flex;
     align-items: center;
     padding: 30px;
 }
-
 /* footer */
 
 .map {
@@ -532,7 +538,7 @@ SPECIFIC STYLES
 
 /* ~ mobile responsive navbar ~ <3 */
 
-@media (max-width: 400px) {
+@media (max-width: 600px) {
     .toggle-button {
         display: flex;
     }
@@ -562,7 +568,10 @@ SPECIFIC STYLES
 /* ~ desktop styling ~ <3 */
 
 @media (min-width: 900px) {
-    
+    /* main styling */
+    .container {
+        max-width: 900px;
+    }
     /* header */
     #tooltip {
         display: block;
@@ -583,7 +592,7 @@ SPECIFIC STYLES
 
     #tooltip:hover .tooltiptext {
         visibility: visible;
-        background-color: var(--black-transluscent);
+        background-color: var(--black);
         color: var(--maroon);
         text-shadow: 0 0 3px var(--maroon-dark);
         margin: 10px;
