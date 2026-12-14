@@ -249,7 +249,7 @@ SPECIFIC STYLES
 .image-section h2 {
     font-size: 16px;
     font-family: var(--body);
-    margin: 0 0 10px;
+    margin: 10px 0;
 }
 .image-section h3 {
     font-size: 36px;
